@@ -5,6 +5,10 @@
 Le script repose sur une page recréée localement, sans API, pour optimiser le remplacement et éviter du pooping.   
 Les changements de routine sont dépliables **via les flèches ▸**, afin de garder un changelog centré sur l’essentiel du code.    
 
+## [8.7.7] (13/12/2026)
+
+<ul><li>8.7.7 : Easter egg pour Noel.</li></ul>
+
 ## [8.7.6] (14/11/2026)
 
 <details>
