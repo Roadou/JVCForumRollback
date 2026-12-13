@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         JVCForumRollback
 // @namespace    https://github.com/Roadou
-// @version      8.7.6
+// @version      8.7.7
 // @description  Ancienne page des forums JVC
 // @author       IceFairy, Atlantis
 // @match        *://www.jeuxvideo.com/forums.htm
@@ -469,15 +469,12 @@ function main() {
                 <div class="forum-section">
                   <div id="main_jaquetteCover" class="f-alaune">
                       <a href="#">
-                        <img src=${jaquetteTopImg}>
-                        <!-- 
+                        <img src="https://image.noelshack.com/fichiers/2017/49/7/1512927071-fffffffffffffffffffffff.png" style="position: absolute;z-index: 1;height: 100%;object-fit: contain;">
                         <img src="https://image.jeuxvideo.com/medias-md/157322/1573218277-2396-card.png" style="height: 100%; object-fit: cover; filter: grayscale(25%) brightness(107%);">
-                        <img src="https://static.jvc.gg/unversioned/img/default-og.png" style="height: 100%; object-fit: cover; filter: grayscale(25%) brightness(107%);">
-                        -->
-                      <p class="nom-forum">${jeuxLinksNodes[0].title}</p>
-                      <!-- 
-                      <p class="nom-forum">Forums Favoris</p>
-                      -->
+
+
+                      <p class="nom-forum" style="position: absolute;z-index: 1;">Joyeux Noël et Bonne Année les kheys</p>
+
                     </a></div>
                 </div>
               </div>
