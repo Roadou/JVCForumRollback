@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         JVCForumRollback
 // @namespace    https://github.com/Roadou
-// @version      8.7.7
+// @version      8.7.8
 // @description  Ancienne page des forums JVC
 // @author       IceFairy, Atlantis
 // @match        *://www.jeuxvideo.com/forums.htm
@@ -949,7 +949,7 @@ function main() {
     jvPage.appendChild(jvFooter);
 
     //Timeout === 0 => Differe au 2ND CYCLE de rendu JS les elements NON VISUELS (moins important).
-    setTimeout(() => {
+    requestAnimationFrame(() => setTimeout(() => {
 
         //Listener SWITCH MODE_Layout_Blabla_2020
         document.getElementById("switch-layout-blabla").addEventListener("click", () => {
@@ -962,9 +962,9 @@ function main() {
         const jeuxLinks = [...jeuxLinksNodes].map(links => links.getAttribute('href') || jvCare(links.className));
         //MINIATURE LIEN + TOP FORUM LIENS
         document.querySelector('#main_jaquetteCover a').href = jeuxLinks[0];
-        document.querySelectorAll('#top_forumList .card-forum-link').forEach((elem, index) => {
+        for (const [index, elem] of document.querySelectorAll('#top_forumList .card-forum-link').entries()) {
             elem.href = jeuxLinks[index];
-        });
+        }
 
         // https://jvflux.fr/Fonctionnement_technique_de_Jeuxvideo.com#JvCare
         function jvCare(classe) {
@@ -981,7 +981,7 @@ function main() {
             document.querySelector('#main_jaquetteCover a').href = `/profil/${pseudoUser}?mode=favoris`;
         }
         */
-    }, 0);
+    }, 0));
 }
 
 
