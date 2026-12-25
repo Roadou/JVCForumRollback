@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         JVCForumRollback
 // @namespace    https://github.com/Roadou
-// @version      8.7.8
+// @version      8.7.9
 // @description  Ancienne page des forums JVC
 // @author       IceFairy, Atlantis
 // @match        *://www.jeuxvideo.com/forums.htm
@@ -50,6 +50,13 @@ function main() {
     /*---------- NO Diff skin-common.css V 24.7.3 --------------*/
 
     /*---------- Diff skin-forum.css ADD V 24.7.3 --------------*/
+
+    .spreadContainer--rowLayout {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.625rem;
+    }
 
     .card-forum-margin {
       margin-bottom: 1.25rem;
@@ -449,7 +456,7 @@ function main() {
     `
     <div class="layout__row layout__row--gutter layout__breadcrumb">
       <div class="px-3 px-lg-0 mt-3 spreadContainer spreadContainer--rowLayout">
-        <nav class="breadcrumb" role="navigation"><a href="/" class="breadcrumb__item">jeuxvideo.com</a><h1 class="breadcrumb__item">Les Forums de jeuxvideo.com : retrouvez notre communauté et venez échanger avec elle sur divers sujets et de nombreux topics</h1></nav>
+        <nav class="breadcrumb" role="navigation"><a href="/" class="breadcrumb__item">Accueil</a><h1 class="breadcrumb__item">Les Forums de jeuxvideo.com : retrouvez notre communauté et venez échanger avec elle sur divers sujets et de nombreux topics</h1></nav>
             <div><span id="switch-layout-blabla" class="breadcrumb-icon icon-menu-puzzle" title="Remonter / Descendre les blablas">&nbsp;2020</span>
             </div>
       </div>

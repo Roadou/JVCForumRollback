@@ -5,9 +5,9 @@
 Le script repose sur une page recréée localement, sans API, pour optimiser le remplacement et éviter du pooping.   
 Les changements de routine sont dépliables **via les flèches ▸**, afin de garder un changelog centré sur l’essentiel du code.    
 
-## [8.7.8] (25/12/2026)
+## [8.7.9] (25/12/2026)
 
-<ul><li>Loop For of et RAF.</li></ul>
+<ul><li>Loop For of et RAF. Mise à jour CSS et HTML</li></ul>
 
 ## [8.7.7] (13/12/2026)
 
