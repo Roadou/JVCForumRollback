@@ -5,6 +5,10 @@
 Le script repose sur une page recréée localement, sans API, pour optimiser le remplacement et éviter du pooping.   
 Les changements de routine sont dépliables **via les flèches ▸**, afin de garder un changelog centré sur l’essentiel du code.    
 
+## [8.8.0] (03/01/2026)
+
+<ul><li>Fin Easter egg pour Noel.</li></ul>
+
 ## [8.7.9] (25/12/2026)
 
 <ul><li>Loop For of et RAF. Mise à jour CSS et HTML</li></ul>
